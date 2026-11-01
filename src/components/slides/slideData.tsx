@@ -203,9 +203,9 @@ const SlideSourcing = () => (
 
       <div className="grid grid-cols-4 gap-6">
         {[
-          { label: 'Our Internal Accelerators', items: ['Imagine Engine Accelerator', 'Startup Factory Hub'] },
+          { label: 'Our Internal Accelerator', items: ['Startup Factory Hub'] },
           { label: 'Accelerator Partnerships', items: ['Nasdaq Entrepreneurial Center', 'NVIDIA Inception Program', 'Startup Bootcamp (Europe)', 'Plug & Play'] },
-          { label: 'Network of VC Firms', items: ['Ten-Firm Network', 'NVIDIA VC'] },
+          { label: 'Network of VC Firms', items: ['Network of 79 Firms', 'NVIDIA VC'] },
           { label: 'University Networks', items: ['Advancing Photonics Technologies (APT)', 'Princeton & Lehigh', '+ 8 other university partners'] },
         ].map((col, ci) => (
           <div key={ci} className="border border-geometric-accent/15 bg-geometric-secondary/10 p-8 rounded-sm">
@@ -526,7 +526,7 @@ const SlideOffering = () => (
           { term: 'Targeted Fund Size', value: '$100M (expandable to $500M)' },
           { term: "Sponsor's Commitment", value: '1% of Targeted Fund Size' },
           { term: 'Minimum Investment', value: '$1,000,000.00' },
-          { term: 'Committed Investment Due at Closing', value: '50% (except as mutually agreed)' },
+          { term: 'Committed Investment Due at Closing', value: '15% (remainder called as investments are made)' },
         ].map((item) => (
           <div key={item.term} className="flex items-center justify-between py-5 border-b border-geometric-accent/10">
             <span className="font-technical text-[13px] tracking-wider text-geometric-accent/40">{item.term}</span>

@@ -458,7 +458,7 @@ const DataRoom: React.FC = () => {
                   <h2 className="font-technical text-xl md:text-2xl tracking-wider text-foreground mb-2 group-hover:text-primary transition-colors">INVESTMENT.PRESENTATION</h2>
                   <p className="text-sm text-muted-foreground font-technical leading-relaxed mb-4 max-w-xl">The complete pitch deck — thesis, 10-factor criteria, sourcing engine, and fund economics.</p>
                   <div className="flex flex-wrap gap-x-4 gap-y-1 text-[10px] font-technical text-muted-foreground tracking-wider">
-                    <span>▸ 14.SLIDES</span><span>▸ PDF.FORMAT</span><span>▸ CONFIDENTIAL</span>
+                    <span>▸ 21.SLIDES</span><span>▸ PDF.FORMAT</span><span>▸ CONFIDENTIAL</span>
                   </div>
                 </div>
                 <div className="flex items-center justify-center md:w-56 p-6 md:p-8 md:border-l border-primary/20 bg-background/40">

@@ -168,14 +168,14 @@ const WhyNow = () => (
 // ── 05 SOURCING ───────────────────────────────────────────
 const Sourcing = () => (
   <div>
-    <Title sub="A curated pipeline built from internal accelerators, strategic partnerships, and deep network access.">
+    <Title sub="Our two competitive advantages: good deal flow through our own accelerator, and founders who build the technology themselves.">
       Sourcing Advantage
     </Title>
     <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
       {[
-        { label: 'INTERNAL ACCELERATORS', items: ['Imagine Engine Accelerator', 'Startup Factory Hub'] },
+        { label: 'INTERNAL ACCELERATOR', items: ['Startup Factory Hub — sources, builds and validates startups in-house, so companies arrive built and diligence-ready'] },
         { label: 'ACCELERATOR PARTNERSHIPS', items: ['Nasdaq Entrepreneurial Center', 'NVIDIA Inception Program', 'Startup Bootcamp (Europe)', 'Plug & Play'] },
-        { label: 'NETWORK OF VC FIRMS', items: ['Ten-Firm Network', 'NVIDIA VC'] },
+        { label: 'NETWORK OF VC FIRMS', items: ['A network of 79 firms, including NVIDIA VC'] },
         { label: 'UNIVERSITY NETWORKS', items: ['Advancing Photonics Technologies (APT)', 'Princeton & Lehigh', '+ 8 other university partners'] },
       ].map((c, i) => (
         <Card key={c.label} label={c.label} i={i}>
@@ -345,9 +345,9 @@ const Accelerator = () => (
 
     <div className="grid grid-cols-1 md:grid-cols-3 gap-3 mb-4">
       {[
-        { k: 'ALLOCATION', v: '5%', d: 'of the Fund reserved for accelerator-sourced companies' },
-        { k: 'STANDARD CHECK', v: '$250,000', d: 'uniform initial ticket, no bespoke negotiation' },
-        { k: 'VALUATION', v: 'STANDARDIZED', d: 'fixed valuation band applied across the cohort' },
+        { k: 'STANDARD CHECK', v: '$250,000', d: 'for 10% equity — the same standard terms for every company in the program' },
+        { k: 'LATAM CHECK', v: '$50,000', d: 'for LATAM startups, under the same standard valuation program' },
+        { k: 'VALUATION', v: 'STANDARDIZED', d: 'no per-deal valuation negotiation — program checks range from $50K to $250K' },
       ].map((m, i) => (
         <Card key={m.k} label={m.k} i={i}>
           <div className="font-display text-[28px] text-foreground leading-none mb-1.5">{m.v}</div>
@@ -359,8 +359,9 @@ const Accelerator = () => (
     <Card label="[ HOW.IT.WORKS ]" i={3}>
       <ul className="space-y-1.5 text-[14px] text-muted-foreground leading-snug">
         <li>· Founders join the accelerator at no cost and without giving up equity to the program.</li>
+        <li>· The program covers all types of technology companies in the Fund's three areas — Space, Deep Tech and Quantum — including software in deep tech.</li>
         <li>· Cohorts are mentored, pitch-trained and diligence-prepared against our 10-factor framework.</li>
-        <li>· Graduates scoring above threshold receive a standard $250,000 check at a pre-agreed valuation.</li>
+        <li>· Graduates scoring above threshold receive the standard $250,000 check for 10% equity.</li>
         <li>· Positions are tracked for follow-on into the core Seed and Series A strategy.</li>
       </ul>
     </Card>
@@ -373,7 +374,7 @@ const Team = () => (
     <Title sub="Founders with deep technical, operational, and investing experience.">Meet the Team</Title>
     <div className="grid grid-cols-2 md:grid-cols-5 gap-3">
       {[
-        { name: 'Khalia Padilla', title: 'Founder & Managing Partner', bio: 'Nasdaq Entrepreneurial Center · Deep tech operator', image: khaliaPadilla, pos: 'object-[center_15%]' },
+        { name: 'Khalia Padilla', title: 'Managing Partner', bio: 'Nasdaq Entrepreneurial Center · Deep tech operator', image: khaliaPadilla, pos: 'object-[center_15%]' },
         { name: 'Ricardo Font', title: 'Founder & Managing Partner', bio: 'Serial entrepreneur · Fund architect', image: ricardoFont },
         { name: 'Dominic Catrambone', title: 'Chief Financial Officer', bio: 'Financial strategy · Fund operations · LP reporting', image: dominicCatrambone },
         { name: 'James Stuber', title: 'Legal Counsel', bio: 'Fund structuring · Securities law', image: jamesStuber },
@@ -398,6 +399,69 @@ const Team = () => (
   </div>
 );
 
+// ── TRACK RECORD ────────────────────────────────────────
+const TrackRecord = () => (
+  <div>
+    <Title sub="What the principals built and earned before Fund I.">
+      Track Record
+    </Title>
+
+    <Fold i={1}>
+      <div className="font-technical text-[11px] tracking-[0.3em] text-geometric-secondary/60 mb-3">
+        KHALIA PADILLA & RICARDO FONT — JOINT INVESTMENTS
+      </div>
+    </Fold>
+    <div className="grid grid-cols-1 md:grid-cols-3 gap-4 mb-3">
+      {[
+        { name: 'Deltafood', sector: 'Logistics · Tarragona, Spain', invested: '40K', made: '800K', period: '2 years', mult: '20x' },
+        { name: 'Cocoa and Blues', sector: 'Restaurant / dark kitchen', invested: '25K', made: '€220K', period: '1.5 years', mult: '8.8x' },
+        { name: 'Wonderlands World', sector: 'Operating company', invested: '$50K', made: 'over $150K', period: '11 months', mult: 'over 3x' },
+      ].map((d, i) => (
+        <Card key={d.name} title={d.name} i={i + 1}>
+          <div className="font-technical text-[10px] tracking-[0.25em] text-geometric-secondary/60 mb-3">{d.sector.toUpperCase()}</div>
+          <div className="space-y-1.5">
+            {[
+              ['Invested', d.invested],
+              ['Money made', d.made],
+              ['Period', d.period],
+              ['Return', d.mult],
+            ].map(([k, v]) => (
+              <div key={k} className="flex justify-between gap-3 border-b border-border/60 py-1">
+                <span className="font-technical text-[11px] tracking-wider text-geometric-secondary/70 uppercase">{k}</span>
+                <span className="text-[13px] text-foreground text-right">{v}</span>
+              </div>
+            ))}
+          </div>
+        </Card>
+      ))}
+    </div>
+    <Fold i={4}>
+      <p className="text-[12px] text-muted-foreground leading-[1.6] mb-6 max-w-4xl">
+        Figures are money made from operating businesses — operating results, not exits.
+      </p>
+    </Fold>
+
+    <Fold i={5}>
+      <div className="font-technical text-[11px] tracking-[0.3em] text-geometric-secondary/60 mb-3">
+        DOMINIC CATRAMBONE · CFO — PATHFINDER FUND STRATEGIES (PREVIOUS FIRM)
+      </div>
+    </Fold>
+    <Card i={6}>
+      <Bullets
+        items={[
+          'Managing Director of a hedge fund overseeing $850M AUM.',
+          'Developed the Large Cap Strategy that became the Volshares Large Cap ETF (VSL, NYSE) — CEO and portfolio manager; ranked #1 in its category two consecutive years; the fund closed when COVID hit.',
+          'Dividend Strategy SMA: ~$3.3M under management at Interactive Brokers.',
+        ]}
+      />
+      <p className="text-[12px] text-muted-foreground leading-[1.6] mt-3">
+        Dominic's figures are managed-account results from his previous firm — not exits — and are not combined
+        with the principals' investment results above.
+      </p>
+    </Card>
+  </div>
+);
+
 // ── 09 OFFERING ───────────────────────────────────────────
 const Offering = () => (
   <div>
@@ -409,7 +473,8 @@ const Offering = () => (
         { term: 'Targeted Fund Size', value: '$100M (expandable to $500M)' },
         { term: "Sponsor's Commitment", value: '1% of targeted fund size' },
         { term: 'Minimum Investment', value: '$1,000,000' },
-        { term: 'Due at Closing', value: '50% (except as mutually agreed)' },
+        { term: 'Due at Closing', value: '15% of committed capital' },
+        { term: 'Remaining Commitment', value: 'Called as investments are made' },
       ]}
     />
     <Fold i={5}>
@@ -457,7 +522,7 @@ const TermsSheet = () => (
             ['Investment Manager', 'Decahedron Management LLC'],
             ['Term', '10 years, two 1-year extensions'],
             ['Investment Period', '5 years from final closing'],
-            ['Strategy', 'Growth-stage technology equity'],
+            ['Strategy', 'Early-stage technology equity — Space, Deep Tech, Quantum'],
           ].map(([k, v]) => (
             <div key={k} className="flex justify-between gap-3 border-b border-border/60 py-1.5">
               <span className="font-technical text-[11px] tracking-wider text-geometric-secondary/70 uppercase">{k}</span>
@@ -471,7 +536,7 @@ const TermsSheet = () => (
         <div className="space-y-1.5">
           {[
             ['Minimum Commitment', '$1,000,000'],
-            ['Due at Closing', '50% (or as mutually agreed)'],
+            ['Due at Closing', '15% of committed capital'],
             ['Capital Calls', '10 business days written notice'],
             ['Management Fee', '2% / 1.5% after investment period'],
             ['Carried Interest', '20% of gains'],
@@ -515,7 +580,7 @@ const DueDiligence = () => (
         {
           label: '[ STRATEGY ]',
           items: [
-            'Growth-stage only; no seed or pre-seed exposure.',
+            'Seed through Series A–C across Space, Deep Tech and Quantum, including software in deep tech.',
             '10-factor Company Coefficient scoring on every investment.',
           ],
         },
@@ -601,6 +666,7 @@ export const lpBrochurePages: { kicker: string; render: React.FC }[] = [
   { kicker: '[ STRATEGY · $500M ]', render: StrategyB },
   { kicker: '[ ACCELERATOR ]', render: Accelerator },
   { kicker: '[ THE.TEAM ]', render: Team },
+  { kicker: '[ TRACK.RECORD ]', render: TrackRecord },
   { kicker: '[ THE.OFFERING ]', render: Offering },
   { kicker: '[ FUND.ORGANIZATION ]', render: FundOrg },
   { kicker: '[ TERMS.SHEET ]', render: TermsSheet },

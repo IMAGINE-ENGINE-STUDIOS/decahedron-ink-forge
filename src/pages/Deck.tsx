@@ -22,8 +22,11 @@ import slide15 from '@/assets/deck/slide-15.jpg';
 import slide16 from '@/assets/deck/slide-16.jpg';
 import slide17 from '@/assets/deck/slide-17.jpg';
 import slide18 from '@/assets/deck/slide-18.jpg';
+import slide19 from '@/assets/deck/slide-19.jpg';
+import slide20 from '@/assets/deck/slide-20.jpg';
+import slide21 from '@/assets/deck/slide-21.jpg';
 
-const slides = [slide1, slide2, slide3, slide4, slide5, slide6, slide7, slide8, slide9, slide10, slide11, slide12, slide13, slide14, slide15, slide16, slide17, slide18];
+const slides = [slide1, slide2, slide3, slide4, slide5, slide6, slide7, slide8, slide9, slide10, slide11, slide12, slide13, slide14, slide15, slide16, slide17, slide18, slide19, slide20, slide21];
 
 const DECK_PASSWORD = 'VentureFund';
 
