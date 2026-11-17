@@ -5,9 +5,9 @@ import dominicCatrambone from '@/assets/team/dominic-catrambone.jpg';
 import jamesStuber from '@/assets/team/james-stuber.jpg';
 import nMacdonnellUlsch from '@/assets/team/n-macdonnell-ulsch.jpg';
 import nasaLogo from '@/assets/partners/nasa.svg';
-import nasaTTAsset from '@/assets/partners/nasa-tech-transfer.png.asset.json';
-import aptAsset from '@/assets/partners/advancing-photonics.webp.asset.json';
-import nvInceptionAsset from '@/assets/partners/nvidia-inception.webp.asset.json';
+import nasaTTLogo from '@/assets/partners/nasa-tech-transfer.png';
+import aptLogo from '@/assets/partners/advancing-photonics.webp';
+import nvInceptionLogo from '@/assets/partners/nvidia-inception.webp';
 import uksaLogo from '@/assets/partners/uksa.png';
 import startupFactoryLogo from '@/assets/partners/startup-factory-hub.ico';
 
@@ -139,7 +139,7 @@ const Benefits = () => (
       </Card>
       <Card>
         <div className="flex items-center gap-3 mb-2">
-          <div className="h-9 px-1.5 rounded-sm border border-technical-line/50 bg-background/60 flex items-center justify-center"><img src={nvInceptionAsset.url} alt="NVIDIA Inception logo" className="h-7 w-auto object-contain" /></div>
+          <div className="h-9 px-1.5 rounded-sm border border-technical-line/50 bg-background/60 flex items-center justify-center"><img src={nvInceptionLogo} alt="NVIDIA Inception logo" className="h-7 w-auto object-contain" /></div>
           <div>
             <div className={T.label}>AI & COMPUTE PARTNER</div>
             <h3 className="font-display text-foreground text-[clamp(14px,2.3vh,20px)]">NVIDIA Inception</h3>
@@ -164,9 +164,9 @@ const Network = () => (
     <div className="grid grid-cols-2 gap-[clamp(6px,1.4vh,14px)] flex-1 min-h-0 max-h-[60vh]">
       {[
         { n: 'NASA', d: 'National Aeronautics and Space Administration', img: nasaLogo },
-        { n: 'NASA Technology Transfer', d: 'Licensing of NASA patents & technologies', img: nasaTTAsset.url },
+        { n: 'NASA Technology Transfer', d: 'Licensing of NASA patents & technologies', img: nasaTTLogo },
         { n: 'UK Space Agency', d: 'United Kingdom space programme', img: uksaLogo },
-        { n: 'Advancing Photonics Technologies', d: 'Photonics innovation & commercialization', img: aptAsset.url },
+        { n: 'Advancing Photonics Technologies', d: 'Photonics innovation & commercialization', img: aptLogo },
       ].map((o) => (
         <Card key={o.n} className="flex flex-col items-center justify-center text-center bg-card">
           <img src={o.img} alt={`${o.n} logo`} className="h-[clamp(32px,8vh,80px)] w-auto max-w-[80%] object-contain mb-2" loading="eager" decoding="async" draggable={false} />
