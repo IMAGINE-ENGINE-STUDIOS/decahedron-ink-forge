@@ -14,7 +14,7 @@ import startupFactoryLogo from '@/assets/partners/startup-factory-hub.ico';
 /** Every logo/photo in the reverse pitch — preloaded so page turns never wait on images. */
 export const startupPreloadImages: string[] = [
   khaliaPadilla, ricardoFont, dominicCatrambone, jamesStuber, nMacdonnellUlsch,
-  nasaLogo, nasaTTAsset.url, aptAsset.url, nvInceptionAsset.url, uksaLogo, startupFactoryLogo,
+  nasaLogo, nasaTTLogo, aptLogo, nvInceptionLogo, uksaLogo, startupFactoryLogo,
 ];
 
 /** Fluid type helpers — every sheet must fit the viewport without scrolling. */
