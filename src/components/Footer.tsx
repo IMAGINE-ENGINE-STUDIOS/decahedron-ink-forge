@@ -108,6 +108,9 @@ const Footer: React.FC = () => {
               © 2024 DECAHEDRON.VENTURES | ALL.RIGHTS.RESERVED | PROTOCOL.v2.1
             </div>
               <div className="flex flex-col sm:flex-row items-start sm:items-center space-y-2 sm:space-y-0 sm:space-x-6 font-technical text-xs">
+                <Link to="/blog" className="text-geometric-secondary hover:text-technical-highlight transition-colors">
+                  NEWSLETTER.BLOG
+                </Link>
                 <Link to="/dataroom" className="text-geometric-secondary hover:text-technical-highlight transition-colors">
                   INVESTOR.DATA.ROOM
                 </Link>

@@ -133,8 +133,16 @@ const HeroSection: React.FC = () => {
             >
               [ A.I. RESEARCH ]
             </Button>
-            <Button 
-              variant="outline" 
+            <Button
+              variant="outline"
+              size="lg"
+              onClick={() => window.location.href = '/blog'}
+              className="w-full sm:w-auto font-technical border-2 border-technical-line text-technical-highlight hover:bg-technical-highlight hover:text-primary-foreground px-6 sm:px-10 py-4 sm:py-5 text-xs sm:text-sm font-medium tracking-wider uppercase transition-all duration-300"
+            >
+              [ BLOG ]
+            </Button>
+            <Button
+              variant="outline"
               size="lg"
               onClick={() => document.getElementById('contact')?.scrollIntoView({ behavior: 'smooth' })}
               className="w-full sm:w-auto font-technical border-2 border-technical-line text-technical-highlight hover:bg-technical-highlight hover:text-primary-foreground px-6 sm:px-10 py-4 sm:py-5 text-xs sm:text-sm font-medium tracking-wider uppercase transition-all duration-300"
