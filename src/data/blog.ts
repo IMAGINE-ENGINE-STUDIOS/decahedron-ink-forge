@@ -69,8 +69,71 @@ export const WEEKLY_TOPICS: WeeklyTopic[] = [
   },
 ];
 
-/** Published editions, newest first. Empty until the newsletter launches. */
-export const editions: BlogEdition[] = [];
+/** Published editions, newest first. */
+export const editions: BlogEdition[] = [
+  {
+    slug: "week-1-the-geometry-of-capital",
+    edition: 1,
+    topic: "The Week's Geometry",
+    date: "2026-12-04",
+    title: "Week 1 — The Geometry of Capital",
+    standfirst:
+      "The first week of Geometry of Capital — five studies in how capital is structured, allocated and grown.",
+    cover: "/geometry-of-capital-series-logo.png",
+    body: [
+      "Monday — Investments",
+      "Decahedron Ventures returns to this page with a simple conviction: capital has a geometry.",
+      "Every portfolio is a construction. Proportions decide how weight is carried — how much rests in conviction, how much in reserve, how much in the patience to wait. Long before a return is reported, it is determined by structure: what was funded, in what sequence, at what size, and with what discipline when conditions changed.",
+      "Geometry of Capital is where we will examine that structure in public. Each week: investments on Monday, capital markets on Tuesday, fund finance on Wednesday, frontier sectors on Thursday, and the week in markets on Friday.",
+      "No noise, and no promises — only the measured study of how capital is structured, allocated, and grown.",
+      "We begin again, deliberately.",
+      "Tuesday — Capital Markets",
+      "Capital markets perform one task: they move capital from those who have it to those who can build with it, and they price the distance between the two.",
+      "That distance has components — time, uncertainty, and trust. A primary market sets the first price when new securities are issued. Secondary markets then reprice that judgment continuously, thousands of times a day, as information arrives. Liquidity is what makes the repricing honest: the ability to exit is what gives an entry price its meaning.",
+      "Viewed geometrically, a market is a set of proportions in motion. Indices weight companies by size; portfolios weight assets by conviction; prices weight the future by probability.",
+      "Understanding markets begins with seeing the structure beneath the quotation — not where a price is, but what the price is measuring.",
+      "Wednesday — Fund Finance",
+      "A fund is a schedule before it is a portfolio.",
+      "Investors commit capital; the manager calls it in stages, as opportunities are underwritten. Between commitment and deployment sits the discipline of fund finance: pacing calls so capital is neither idle nor strained, holding reserves for follow-on decisions, and measuring net asset value as the portfolio's honest, if provisional, mark.",
+      "The proportions matter. Too little reserve, and a fund cannot support its strongest companies when they need it. Too much, and committed capital sits unproductive. The investment period, the recycling of early proceeds, the sequencing of exits — each is a structural choice made years before its consequences are known.",
+      "Fund finance rarely makes headlines. It is, nonetheless, where the geometry of a fund is drawn: quietly, in advance, and in ratios.",
+      "Thursday — Frontier Sectors",
+      "Frontier sectors test the standard geometry of venture capital.",
+      "A software company can iterate in weeks. A photonics, space, or advanced-materials company iterates in fabrication runs, test campaigns, and regulatory milestones — cycles measured in quarters and years, with capital requirements to match. The science is not slower; the feedback loops are physical.",
+      "This changes how capital must be structured. Financing is staged against technical milestones rather than calendar dates. Reserves carry more weight, because the distance between a working prototype and a manufacturable product is where frontier companies most often run out of road. Timelines extend, and so must the patience of the capital behind them.",
+      "None of this makes frontier sectors uninvestable. It makes them a distinct discipline — one where understanding the underlying technology is not diligence decoration, but the substance of the investment decision itself.",
+      "Friday — The Week in Markets",
+      "The week in markets: a study in proportion.",
+      "In a four-session week shortened by Thanksgiving, U.S. equities staged their strongest advance in more than a year. The S&P 500 rose 5.6% to close at 7,297.49 — its best week since April 2025. The Nasdaq Composite gained 6.7% to 24,129.50, and the Dow Jones Industrial Average added 5.5% to 50,774.94, its best week since 2022. Small caps kept pace: the Russell 2000 rose 6.5%.",
+      "Context gives the numbers their shape. The rally followed the prior week's sharp decline and recovered only part of November's losses: even after Friday's close, the S&P 500 stood 3.7% below its October 30 level.",
+      "A single week, in either direction, is a data point. The structure — what was sold, what was bought back, and at what valuations — is the information.",
+    ],
+    sources: [
+      {
+        label:
+          "Associated Press index summary, via Barchart — How major US stock indexes fared Friday 11/27/2026",
+        url: "https://www.barchart.com/story/news/9036297/how-major-us-stock-indexes-fared-friday-11-27-2026",
+      },
+      {
+        label: "Reuters market coverage, via LA Post",
+        url: "https://www.lapost.com/content/wall-st-futures-surge-as-investors-return-from-holiday",
+      },
+      {
+        label: "Investopedia — Stock Market Today, November 27, 2026",
+        url: "https://www.investopedia.com/stock-market-today-dow-jones-s-and-p-500-nasdaq-11272026-12283022",
+      },
+      {
+        label: "First Financial Trust — weekly market table, November 30, 2026",
+        url: "https://www.firstfinancialtrust.com/2026/11/30/marketing-week-november-30-2026/",
+      },
+      {
+        label: "Webull market coverage — November context for the S&P 500",
+        url: "https://www.webull.com/news/16001432409367552",
+      },
+    ],
+    linkedinUrl: null,
+  },
+];
 
 export const getEditionBySlug = (slug: string): BlogEdition | undefined =>
   editions.find((e) => e.slug === slug);
